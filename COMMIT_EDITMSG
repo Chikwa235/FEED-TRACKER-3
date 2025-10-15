@@ -1,0 +1,7 @@
+fix(package.json): correct structure, add scripts, and set react-scripts@5.0.1
+
+- Removed invalid JSON characters causing schema errors
+- Fixed trailing commas and misplaced keys
+- Added standard CRA scripts: start, build, test, eject
+- Updated react-scripts to stable version (5.0.1)
+- Organized dependencies and devDependencies
